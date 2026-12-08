@@ -1,0 +1,10 @@
+# Python 3.10
+numpy==1.26.4
+pandas==2.3.3
+torch==2.14.1
+mediapipe==0.10.21
+opencv-python==4.11.0.86
+pytubefix==11.2.1
+tqdm==4.67.1
+viser==1.1.1
+matplotlib==3.10.9

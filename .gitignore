@@ -1,0 +1,10 @@
+# 원본 영상(얼굴)은 올리지 않음. 키포인트는 클래스 폴더로 정리한 것만 포함
+data/raw_videos/
+data/raw_keypoints/*.npz
+# 스크립트 실행 시 다시 생성되는 파일 (labels.json은 포함)
+data/processed/
+data/output/
+data/dataset/*.npy
+__pycache__/
+.vscode/
+.DS_Store
